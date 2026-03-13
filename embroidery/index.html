@@ -1,0 +1,384 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Embroidery Designs</title>
+
+<style>
+
+body{
+margin:0;
+font-family: 'Segoe UI', sans-serif;
+background:#fff9fb;
+color:#333;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 60px;
+background:#b30059;
+color:white;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:500;
+font-size:16px;
+}
+
+/* HERO */
+
+.hero{
+height:95vh;
+background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+url("img8.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+color:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:22px;
+}
+
+/* SECTIONS */
+
+section{
+padding:100px 12%;
+}
+
+h2{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+}
+
+/* ABOUT */
+
+.about{
+background:#ffe6f2;
+text-align:center;
+font-size:18px;
+line-height:1.8;
+}
+
+/* CATEGORIES */
+
+.categories{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.cat{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+text-align:center;
+font-size:18px;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:12px;
+transition:0.4s;
+cursor:pointer;
+}
+
+.gallery img:hover{
+transform:scale(1.08);
+}
+
+/* TESTIMONIALS */
+
+.testimonials{
+background:#fff0f6;
+}
+
+.review{
+max-width:700px;
+margin:20px auto;
+font-style:italic;
+text-align:center;
+}
+
+/* CONTACT */
+
+.contact{
+background:#ffe6f2;
+}
+
+form{
+max-width:500px;
+margin:auto;
+}
+
+form input, form textarea{
+width:100%;
+padding:14px;
+margin:12px 0;
+border-radius:6px;
+border:1px solid #ccc;
+font-size:16px;
+}
+
+form button{
+padding:14px 30px;
+background:#b30059;
+color:white;
+border:none;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+}
+
+/* MAP */
+
+.map{
+margin-top:50px;
+display:flex;
+justify-content:center;
+}
+
+/* FOOTER */
+
+footer{
+background:#b30059;
+color:white;
+text-align:center;
+padding:25px;
+font-size:15px;
+}
+
+/* FLOAT BUTTONS */
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px;
+border-radius:50%;
+font-size:20px;
+text-decoration:none;
+}
+
+.instagram{
+position:fixed;
+bottom:80px;
+right:20px;
+background:#E1306C;
+color:white;
+padding:15px;
+border-radius:50%;
+font-size:20px;
+text-decoration:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<h2>Embroidery Designs</h2>
+
+<div>
+
+<a href="#about">About</a>
+<a href="#categories">Categories</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+
+</div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<div class="hero">
+
+<h1>Embroidery Designs</h1>
+
+<p>Beautiful Machine Embroidery | 10+ Years Experience</p>
+
+</div>
+
+
+<!-- ABOUT -->
+
+<section id="about" class="about">
+
+<h2>About Ramya</h2>
+
+<p>
+
+Ramya is a professional embroidery designer with **10+ years experience**
+in creating beautiful blouse embroidery designs.
+
+She specializes in **machine embroidery designs**, bridal blouse embroidery,
+traditional blouse patterns and custom embroidery work.
+
+Location: **Boduppal**
+
+</p>
+
+</section>
+
+
+<!-- CATEGORIES -->
+
+<section id="categories">
+
+<h2>Embroidery Categories</h2>
+
+<div class="categories">
+
+<div class="cat">Bridal Blouse Embroidery</div>
+<div class="cat">Saree Blouse Embroidery</div>
+<div class="cat">Party Wear Embroidery</div>
+<div class="cat">Traditional Embroidery</div>
+<div class="cat">Custom Machine Embroidery</div>
+
+</div>
+
+</section>
+
+
+<!-- GALLERY -->
+
+<section id="gallery">
+
+<h2>Our Designs</h2>
+
+<div class="gallery">
+
+<img src="img1.jpeg">
+<img src="img2.jpeg">
+<img src="img3.jpeg">
+<img src="img4.jpeg">
+<img src="img5.jpeg">
+<img src="img6.jpeg">
+<img src="img7.jpeg">
+
+
+</div>
+
+</section>
+
+
+<!-- TESTIMONIALS -->
+
+<section class="testimonials">
+
+<h2>Customer Reviews</h2>
+
+<p class="review">"Beautiful embroidery work and very neat finishing."</p>
+
+<p class="review">"Amazing blouse designs. Highly recommended."</p>
+
+<p class="review">"Very professional embroidery designs."</p>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+
+<h2>Send Message</h2>
+
+
+
+<form id="contactForm">
+
+<input type="text" name="name" placeholder="Your Name" required>
+
+<input type="tel" name="phone" placeholder="Phone Number" required>
+
+<input type="text" name="design" placeholder="Design Type">
+
+<textarea name="message" placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+<script>
+
+const scriptURL = "https://script.google.com/macros/s/AKfycbx1m1FmNNww3fCMNGeCat9HeB_hoD4P_tqD8wvsrQUtqIUUW8148Z7dcbl2dwOAqE8e7Q/exec"
+
+const form = document.getElementById("contactForm")
+
+form.addEventListener("submit", e => {
+
+e.preventDefault()
+
+fetch(scriptURL, {
+method: "POST",
+body: new FormData(form)
+})
+.then(() => alert("Message sent successfully!"))
+.catch(() => alert("Error sending message"))
+
+})
+
+</script>
+<div class="map">
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30454.716251715407!2d78.56515510222165!3d17.41948694225758!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb9ebec375d469%3A0x1fec424f78c142ba!2sBoduppal%2C%20Hyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1773389440997!5m2!1sen!2sin"
+width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Embroidery Designs | Boduppal</p>
+
+</footer>
+
+
+<a class="whatsapp" href="https://wa.me/918019856864">W</a>
+
+<a class="instagram" href="https://www.instagram.com/sapavat_ramya_sri/">I</a>
+
+
+</body>
+</html>
+```

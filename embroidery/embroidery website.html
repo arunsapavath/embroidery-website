@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ramya Embroidery Designs</title>
+
+<style>
+
+/* GENERAL */
+
+body{
+margin:0;
+font-family: 'Segoe UI', sans-serif;
+background:#fffafc;
+color:#333;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:#b30059;
+color:white;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+margin:0 10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* HERO */
+
+.hero{
+height:60vh;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+background:linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)),
+url("https://images.unsplash.com/photo-1602810317098-2d7b9d9d1b28");
+background-size:cover;
+color:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:45px;
+}
+
+.hero button{
+padding:12px 25px;
+background:#ff4da6;
+border:none;
+color:white;
+font-size:16px;
+cursor:pointer;
+border-radius:5px;
+}
+
+/* SECTIONS */
+
+section{
+padding:60px 10%;
+text-align:center;
+}
+
+/* ABOUT */
+
+.about{
+background:#ffe6f2;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* FORM */
+
+form input,form textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+form button{
+padding:12px 25px;
+background:#b30059;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+background:#b30059;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+/* FLOAT BUTTONS */
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px;
+border-radius:50%;
+font-size:20px;
+text-decoration:none;
+}
+
+.instagram{
+position:fixed;
+bottom:80px;
+right:20px;
+background:#E1306C;
+color:white;
+padding:15px;
+border-radius:50%;
+font-size:20px;
+text-decoration:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<h2>Ramya Embroidery</h2>
+
+<div>
+<a href="#about">About</a>
+<a href="#gallery">Designs</a>
+<a href="#contact">Contact</a>
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<div class="hero">
+
+<h1>Beautiful Embroidery Designs</h1>
+
+<p>Professional Machine Embroidery by Ramya</p>
+
+<button onclick="document.getElementById('contact').scrollIntoView()">
+Send Message
+</button>
+
+</div>
+
+<!-- ABOUT -->
+
+<section id="about" class="about">
+
+<h2>About Ramya</h2>
+
+<p>
+
+Ramya is a professional embroidery designer with **10+ years of experience** in
+creating beautiful blouse and saree embroidery designs.
+
+Specialized in **machine embroidery designs**, bridal blouses,
+traditional saree blouses, and custom embroidery patterns.
+
+</p>
+
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery">
+
+<h2>Our Embroidery Designs</h2>
+
+<div class="gallery">
+
+<img src="design1.jpg">
+<img src="design2.jpg">
+<img src="design3.jpg">
+<img src="design4.jpg">
+<img src="design5.jpg">
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2>Send Message</h2>
+
+<form id="contactForm">
+
+<input type="text" name="name" placeholder="Your Name" required>
+
+<input type="tel" name="phone" placeholder="Phone Number" required>
+
+<input type="text" name="design" placeholder="Design Type">
+
+<textarea name="message" placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+<p>Phone: 8019856864</p>
+
+<p>Email: arunstrikes6@gmail.com</p>
+
+</section>
+
+<footer>
+
+<p>© Ramya Embroidery Designs</p>
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/918019856864">W</a>
+
+<a class="instagram"
+href="https://www.instagram.com/sapavat_ramya_sri/">
+I
+</a>
+
+<script>
+
+document.getElementById("contactForm")
+.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+alert("Message sent successfully!");
+
+});
+
+</script>
+
+</body>
+</html>
